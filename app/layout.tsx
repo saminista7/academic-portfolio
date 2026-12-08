@@ -31,7 +31,7 @@ const mono = JetBrains_Mono({
 });
 
 const description =
-  "Ahnaf Samin, AI engineer and researcher. Peer-reviewed work in low-resource Bengali NLP, medical imaging, and machine learning for critical infrastructure, published in Scientific Reports, Frontiers in Medicine and at IEEE ICCIT.";
+  "Ahnaf Samin, AI engineer and researcher. Peer-reviewed work in machine learning for critical-infrastructure security, medical imaging, and low-resource Bengali NLP, published in Scientific Reports, Frontiers in Medicine and at IEEE ICCIT.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(profile.siteUrl),
@@ -43,11 +43,12 @@ export const metadata: Metadata = {
   authors: [{ name: profile.name, url: profile.links.orcid }],
   keywords: [
     "Ahnaf Samin",
-    "low-resource NLP",
-    "Bengali NLP",
-    "medical image analysis",
+    "cyber-physical systems security",
     "SCADA intrusion detection",
+    "smart grid security",
     "anomaly detection",
+    "medical image analysis",
+    "medical AI",
     "retrieval-augmented generation",
     "responsible AI governance",
   ],
