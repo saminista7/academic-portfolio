@@ -15,7 +15,7 @@ export const skillGroups: SkillGroup[] = [
     items: [
       { name: "PyTorch", level: "Primary research framework" },
       { name: "TensorFlow / Keras", level: "Published work, including the MRI architecture" },
-      { name: "Hugging Face Transformers", level: "Fine-tuning for low-resource NLP" },
+      { name: "Hugging Face Transformers", level: "Fine-tuning transformer models" },
       { name: "scikit-learn", level: "Feature selection, baselines, evaluation" },
       // "Model training" is the accurate scope here: frameworks, not kernels.
       { name: "CUDA GPUs", level: "Model training" },

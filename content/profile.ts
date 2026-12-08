@@ -6,7 +6,7 @@ export const profile = {
   // I graduated in 2024, so never "undergraduate" or "final-year student".
   title: "AI Engineer and Researcher",
   positioning:
-    "Deep learning for low-resource languages, medical imaging, and the critical infrastructure where a model’s failure actually costs something.",
+    "Deep learning for the security of cyber-physical systems and for medical AI, where a model’s failure actually costs something.",
   location: "Dhaka, Bangladesh",
   timezone: "Asia/Dhaka (UTC+6)",
   email: "ahnaf.samin7@gmail.com",
@@ -45,9 +45,9 @@ export const profile = {
   ],
 
   researchInterests: [
-    "NLP for low-resource languages, with a focus on Bengali",
-    "Deep learning for medical image analysis",
-    "Applied ML for time-series forecasting, anomaly detection, and critical-infrastructure security",
+    "Security of cyber-physical systems: intrusion and anomaly detection for smart grids and other critical infrastructure",
+    "Trustworthy AI for medicine: medical image analysis and clinical data, evaluated honestly",
+    "Machine learning on imbalanced, real-world time-series and sensor data",
     "Large language models, retrieval-augmented generation, and multi-agent AI systems",
   ],
 } as const;
@@ -56,14 +56,14 @@ export const profile = {
 export const researchStatement = {
   lead: "I work on deep learning in the three conditions that make it hard to do honestly: when the data is scarce, when the system is already deployed, and when being wrong has a cost.",
   paragraphs: [
-    "Those three conditions have shaped every project I have published. Bengali has roughly 230 million speakers and almost no annotated corpora for figurative language, so for my undergraduate thesis I built the dataset before I could build the model: 2,649 emoji-aware sentences, released publicly, because the benchmark was the contribution as much as the classifier that followed it.",
-    "Medical imaging taught me the opposite lesson about size. A 4-class brain-tumour MRI task does not need a large network; it needs a small one evaluated carefully. The architecture I conceived for that work reaches 96.05% accuracy with roughly 1.46 million parameters. The part I would defend first is not the accuracy but the limitations section: the source collection carries no patient identifiers, so we could not split patient-wise, and we said so rather than letting the number stand unqualified. An inflated figure on a medical task is worse than no figure.",
-    "Smart-grid SCADA brought both problems together with a consequence attached. Intrusion detection on power-system telemetry is a severely imbalanced multivariate time-series problem where a false negative is a compromised substation. My first-author paper in Scientific Reports pairs mutual-information feature selection with a CNN-Transformer-BiGRU hybrid and ADASYN balancing, reaching 0.94 ROC-AUC on the MSU power-system benchmark.",
+    "Smart-grid SCADA brought all three together. Intrusion detection on power-system telemetry is a severely imbalanced multivariate time-series problem where a false negative is a compromised substation. My first-author paper in Scientific Reports pairs mutual-information feature selection with a CNN-Transformer-BiGRU hybrid and ADASYN balancing, reaching 0.94 ROC-AUC on the MSU power-system benchmark.",
+    "Medical imaging taught me a lesson about size. A 4-class brain-tumour MRI task does not need a large network; it needs a small one evaluated carefully. The architecture I conceived for that work reaches 96.05% accuracy with roughly 1.46 million parameters. The part I would defend first is not the accuracy but the limitations section: the source collection carries no patient identifiers, so we could not split patient-wise, and we said so rather than letting the number stand unqualified. An inflated figure on a medical task is worse than no figure.",
+    "Scarce data came first, in my undergraduate thesis. Bengali has almost no annotated corpora for figurative language, so I built the dataset before the model: 2,649 emoji-aware sentences, released publicly and published at IEEE ICCIT 2025.",
     "Between those papers I spent two years deploying machine learning across a national telecommunications network, which is where I learned what the literature does not report: that most of the difficulty is in monitoring, drift, and the question of who is accountable when the model is wrong. That question is now the one I most want to work on formally.",
   ],
   questions: [
-    "How do we build and evaluate language technology for low-resource languages without importing the evaluation assumptions of English NLP wholesale?",
-    "What does a genuinely leakage-free, reproducible evaluation protocol look like for medical imaging models that are small enough to deploy at the point of care?",
+    "How can intrusion detection for cyber-physical systems keep up with new attacks and changing operating conditions without constant manual retraining?",
     "How should anomaly detection on critical infrastructure be audited, not just measured, so that an operator can act on an alert and a regulator can review the decision afterwards?",
+    "What does a genuinely leakage-free, reproducible evaluation protocol look like for medical AI models that are small enough to deploy at the point of care?",
   ],
 } as const;
