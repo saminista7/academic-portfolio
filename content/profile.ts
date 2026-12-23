@@ -17,7 +17,7 @@ export const profile = {
     github: "https://github.com/saminista7",
     linkedin: "https://www.linkedin.com/in/ahnafsaminbd7/",
   },
-  cvFile: "/Ahnaf_Samin_Academic_CV_7.2.pdf",
+  cvFile: "/Ahnaf_Samin_Academic_CV_6.2.1.pdf",
   cvVersion: "7.2",
   siteUrl: "https://ahnaf-samin.vercel.app",
 
