@@ -17,8 +17,8 @@ export const profile = {
     github: "https://github.com/saminista7",
     linkedin: "https://www.linkedin.com/in/ahnafsaminbd7/",
   },
-  cvFile: "/Ahnaf_Samin_Academic_CV_6.0.pdf",
-  cvVersion: "6.0",
+  cvFile: "/Ahnaf_Samin_Academic_CV_7.2.pdf",
+  cvVersion: "7.2",
   siteUrl: "https://ahnaf-samin.vercel.app",
 
   degree: {
@@ -47,8 +47,8 @@ export const profile = {
   researchInterests: [
     "Security of cyber-physical systems: intrusion and anomaly detection for smart grids and other critical infrastructure",
     "Trustworthy AI for medicine: medical image analysis and clinical data, evaluated honestly",
-    "Machine learning on imbalanced, real-world time-series and sensor data",
-    "Large language models, retrieval-augmented generation, and multi-agent AI systems",
+    "Robustness: how models behave under distribution shift and shortcuts, including after compression",
+    "Accountable LLM agents: retrieval-augmented generation, multi-agent systems and how to audit them",
   ],
 } as const;
 
@@ -59,7 +59,7 @@ export const researchStatement = {
     "Smart-grid SCADA brought all three together. Intrusion detection on power-system telemetry is a severely imbalanced multivariate time-series problem where a false negative is a compromised substation. My first-author paper in Scientific Reports pairs mutual-information feature selection with a CNN-Transformer-BiGRU hybrid and ADASYN balancing, reaching 0.94 ROC-AUC on the MSU power-system benchmark.",
     "Medical imaging taught me a lesson about size. A 4-class brain-tumour MRI task does not need a large network; it needs a small one evaluated carefully. The architecture I conceived for that work reaches 96.05% accuracy with roughly 1.46 million parameters. The part I would defend first is not the accuracy but the limitations section: the source collection carries no patient identifiers, so we could not split patient-wise, and we said so rather than letting the number stand unqualified. An inflated figure on a medical task is worse than no figure.",
     "Scarce data came first, in my undergraduate thesis. Bengali has almost no annotated corpora for figurative language, so I built the dataset before the model: 2,649 emoji-aware sentences, released publicly and published at IEEE ICCIT 2025.",
-    "Between those papers I spent two years deploying machine learning across a national telecommunications network, which is where I learned what the literature does not report: that most of the difficulty is in monitoring, drift, and the question of who is accountable when the model is wrong. That question is now the one I most want to work on formally.",
+    "Between those papers I spent two years in industry, deploying machine learning on a mobile operator’s live network, which is where I learned what the literature does not report: that most of the difficulty is in monitoring, drift, and the question of who is accountable when the model is wrong. That question is now the one I most want to work on formally.",
   ],
   questions: [
     "How can intrusion detection for cyber-physical systems keep up with new attacks and changing operating conditions without constant manual retraining?",

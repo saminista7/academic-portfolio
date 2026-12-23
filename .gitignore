@@ -8,7 +8,7 @@ next-env.d.ts
 .env*
 
 # The served copy lives in public/. This root copy is the local original.
-/Ahnaf_Samin_Academic_CV_6.0.pdf
+/Ahnaf_Samin_Academic_CV_*.pdf
 
 .vercel
 .env*

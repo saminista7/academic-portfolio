@@ -66,6 +66,7 @@ export const publications: Publication[] = [
     url: "https://doi.org/10.1038/s41598-026-70577-4",
     extraLinks: [
       { label: "Nature.com", url: "https://www.nature.com/articles/s41598-026-70577-4" },
+      { label: "Code", url: "https://github.com/saminista7/scada-intrusion-detection" },
     ],
     topics: ["Critical infrastructure", "Time series", "Anomaly detection"],
     contribution:
@@ -137,6 +138,7 @@ export const publications: Publication[] = [
     extraLinks: [
       { label: "IEEE Xplore", url: "https://ieeexplore.ieee.org/document/11491479" },
       { label: "AUST-Sarc dataset", url: "https://doi.org/10.17632/7ryvn5gw88.2" },
+      { label: "Code", url: "https://github.com/saminista7/bangla-sarcasm-emoji-nlp" },
     ],
     topics: ["Low-resource NLP", "Bengali", "Datasets"],
     contribution:
@@ -202,6 +204,9 @@ export const publications: Publication[] = [
     date: "20 May 2026",
     doi: "10.3389/fmed.2026.1743015",
     url: "https://doi.org/10.3389/fmed.2026.1743015",
+    extraLinks: [
+      { label: "Code", url: "https://github.com/saminista7/prudensnet-brain-tumour-mri" },
+    ],
     topics: ["Medical imaging", "Efficient architectures", "Computer vision"],
     // Second by byline but I designed the network, so the wording says both.
     contribution:

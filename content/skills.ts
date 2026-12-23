@@ -49,7 +49,7 @@ export const skillGroups: SkillGroup[] = [
       { name: "Docker", level: "Packaging and deployment" },
       { name: "Google Cloud Platform", level: "Hosting and managed services" },
       { name: "Git", level: "Daily" },
-      { name: "Production ML monitoring", level: "National-scale telecom deployment" },
+      { name: "Production ML monitoring", level: "Live telecom network data" },
     ],
   },
 ];
@@ -72,6 +72,13 @@ export const timeline: TimelineEntry[] = [
     kind: "role",
   },
   {
+    period: "January 2026",
+    title: "IELTS Academic, overall 7.0",
+    org: "CEFR C1",
+    detail: "Valid until January 2028.",
+    kind: "test",
+  },
+  {
     period: "2024 – 2026",
     title: "Galloping Horse Award, four times",
     org: "Huawei Technologies",
@@ -84,15 +91,8 @@ export const timeline: TimelineEntry[] = [
     title: "System Engineer, Analytics & AI Automation",
     org: "Huawei Technologies Bangladesh",
     detail:
-      "Led the PowerStar 2.0 nationwide energy-optimisation deployment across Robi Axiata’s network; 7.79% network-wide power savings.",
+      "Led the PowerStar 2.0 energy-optimisation deployment across most of Robi Axiata’s national network; 7.79% power savings.",
     kind: "role",
-  },
-  {
-    period: "2024",
-    title: "IELTS Academic, overall 7.0",
-    org: "British Council",
-    detail: "Meets the English-language requirement for graduate admission in the UK, EU and USA.",
-    kind: "test",
   },
   {
     period: "February 2020 – April 2024",
@@ -103,9 +103,9 @@ export const timeline: TimelineEntry[] = [
     kind: "education",
   },
   {
-    period: "2023",
+    period: "2020 – 2024",
     title: "Real-Time Bangla Sign Language Translation, ranked 1st of 20",
-    org: "AUST",
+    org: "AUST Soft Computing Lab",
     detail: "Graded A+. Sentence-level sign translation from holistic body and hand keypoints.",
     kind: "award",
   },

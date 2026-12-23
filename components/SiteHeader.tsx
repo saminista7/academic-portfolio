@@ -9,6 +9,7 @@ import ThemeToggle from "./ThemeToggle";
 const sections = [
   { href: "/#research", label: "Research" },
   { href: "/#publications", label: "Publications" },
+  { href: "/#ongoing", label: "Current work" },
   { href: "/#applied", label: "Applied work" },
   { href: "/#record", label: "Record" },
   { href: "/cv", label: "CV" },

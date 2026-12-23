@@ -3,6 +3,7 @@ import { profile } from "@/content/profile";
 import { publications } from "@/content/publications";
 import { experience, artefacts } from "@/content/experience";
 import { skillGroups } from "@/content/skills";
+import { ongoing } from "@/content/ongoing";
 import ExtLink from "@/components/ExtLink";
 
 export const metadata: Metadata = {
@@ -55,10 +56,10 @@ export default function CvPage() {
             </div>
           </div>
           <div className="cv-entry">
-            <p className="cv-entry__period">2024</p>
+            <p className="cv-entry__period">January 2026</p>
             <div>
               <h3 className="cv-entry__title">IELTS Academic, overall {profile.ielts}</h3>
-              <p className="cv-entry__org">British Council</p>
+              <p className="cv-entry__org">CEFR C1, valid until January 2028</p>
             </div>
           </div>
         </section>
@@ -89,6 +90,25 @@ export default function CvPage() {
               </li>
             ))}
           </ol>
+        </section>
+
+        <section className="cv-section" aria-labelledby="cv-ongoing">
+          <h2 id="cv-ongoing" className="cv-section__title">
+            Research in progress
+          </h2>
+          <ul className="cv-projects">
+            {ongoing.map((p) => (
+              <li key={p.slug}>
+                <h3 className="cv-entry__title">
+                  <ExtLink href={p.repo.url}>{p.title}</ExtLink>
+                  <span className="cv-projects__note">
+                    {p.status}, since {p.started}. Not yet peer reviewed.
+                  </span>
+                </h3>
+                <p className="cv-entry__detail">{p.summary}</p>
+              </li>
+            ))}
+          </ul>
         </section>
 
         <section className="cv-section" aria-labelledby="cv-experience">

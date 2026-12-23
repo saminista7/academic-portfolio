@@ -31,6 +31,7 @@ a publication is a one line edit in one file.
 | `content/profile.ts` | Name, links, degree, research statement, objective |
 | `content/publications.ts` | Papers and datasets: authors, venue, DOI, metrics, BibTeX |
 | `content/experience.ts` | Roles, and the smaller projects that support them |
+| `content/ongoing.ts` | Research in progress, labelled as unpublished |
 | `content/skills.ts` | Skills, plus the education and awards timeline |
 
 ## Publication metadata

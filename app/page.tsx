@@ -1,6 +1,7 @@
 import Hero from "@/components/Hero";
 import ResearchStatement from "@/components/ResearchStatement";
 import PublicationList from "@/components/PublicationList";
+import OngoingWork from "@/components/OngoingWork";
 import AppliedWork from "@/components/AppliedWork";
 import RecordSection from "@/components/RecordSection";
 import Contact from "@/components/Contact";
@@ -28,6 +29,7 @@ export default function HomePage() {
         </div>
       </section>
 
+      <OngoingWork />
       <AppliedWork />
       <RecordSection />
       <Contact />
